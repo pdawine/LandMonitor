@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UpdateUser">
+
+    <ImageView
+        android:id="@+id/banner"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/ic_cocoa"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:gravity="center_horizontal" />
+
+    <TextView
+        android:id="@+id/bannerDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/suited_for"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/banner"
+        android:gravity="center_horizontal" />
+
+    <TextView
+        android:id="@+id/fullnameTv"
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:padding="12dp"
+        android:text="@string/full_name"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="@+id/fullname"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/fullname"
+        android:layout_width="230dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:drawableRight="@drawable/ic_supplier"
+        android:hint="Full Name"
+        android:inputType="text"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/fullnameTv"
+        app:layout_constraintTop_toBottomOf="@+id/bannerDescription" />
+
+    <TextView
+        android:id="@+id/groupTv"
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="end"
+        android:textColor="@color/black"
+        android:text="User role"
+        app:layout_constraintBottom_toBottomOf="@+id/group_user"
+        app:layout_constraintStart_toStartOf="@+id/fullnameTv" />
+
+    <EditText
+        android:id="@+id/group_user"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:ems="10"
+        android:hint="Operator"
+        android:inputType="text"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/fullnameTv"
+        app:layout_constraintTop_toBottomOf="@+id/fullname" />
+
+    <TextView
+        android:id="@+id/emailTv"
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="@string/email"
+        android:textColor="@color/black"
+        android:gravity="end"
+        app:layout_constraintBottom_toBottomOf="@+id/email"
+        app:layout_constraintStart_toStartOf="@+id/groupTv" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="230dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:hint="Email Address"
+        android:inputType="textEmailAddress"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/group_user"
+        app:layout_constraintTop_toBottomOf="@+id/group_user" />
+
+    <TextView
+        android:id="@+id/passwordTv"
+        android:layout_width="125dp"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="@string/password"
+        android:gravity="end"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="@+id/password"
+        app:layout_constraintEnd_toStartOf="@+id/password"
+        app:layout_constraintStart_toStartOf="@+id/emailTv" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="230dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:drawableRight="@drawable/ic_password"
+        android:hint="Password"
+        android:inputType="textPassword"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/email"
+        app:layout_constraintTop_toBottomOf="@+id/email" />
+
+    <com.github.gcacace.signaturepad.views.SignaturePad
+        android:id="@+id/signature_pad"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/light_gray"
+        app:layout_constraintTop_toBottomOf="@+id/password"
+        app:penColor="@color/purple_500" />
+
+
+    <Button
+        android:id="@+id/mClearButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/clear_pad"
+        android:textColor="#ffffff"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:backgroundTint="#3CB043"
+        app:layout_constraintEnd_toStartOf="@+id/updateUser"
+        app:layout_constraintStart_toStartOf="@+id/passwordTv"
+        app:layout_constraintTop_toBottomOf="@+id/signature_pad" />
+
+    <Button
+        android:id="@+id/updateUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/update_user"
+        android:textColor="#ffffff"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:backgroundTint="#3CB043"
+        app:layout_constraintRight_toRightOf="@+id/password"
+        app:layout_constraintTop_toBottomOf="@+id/signature_pad" />
+
+    <ProgressBar
+        android:id="@+id/progessBar"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        tools:ignore="MissingConstraints"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/userAccount"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:textSize="14sp"
+        android:textColor="@color/purple_500"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/already_have_account"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/updateUser"
+        app:layout_constraintVertical_bias="0.2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
