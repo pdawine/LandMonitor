@@ -43,7 +43,7 @@ LandMonitor was developed by an Information Management, Monitoring and Evaluatio
 
 Download the Android application (APK) to improve the accuracy and efficiency of your environmental monitoring:
 
-* **Download APK:** `https://sdlo.alwaysdata.net/store/landmonitor.apk`
+* **Download APK:** `https://sdlo.alwaysdata.net/landmonitor.apk`
 
 ### Contact & Support
 For further information, partnership opportunities, or technical support, please contact us:
